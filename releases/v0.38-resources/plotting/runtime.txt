@@ -1,0 +1,27 @@
+DTI v0.37 R1 drawing and proof environment
+
+Drawing
+  Python 3.12.7, Matplotlib 3.9.2, NumPy 1.26.4, Pillow 10.4.0
+  Agg renderer, 170 mm fixed canvas width, 300 dpi PNG and white background.
+  Per-plate heights, facet layouts, and other display settings are defined in
+  the respective plotting scripts. Figure inputs are resolved entirely under
+  inputs/data/selected and the package's frozen verification and design files.
+  Font: Arial regular, bold and italic. General fallback: DejaVu Sans.
+  Mathematics uses built-in mathtext. Vector PDF fonts are subset embedded.
+
+Assembly and verification
+  Python 3.12.14, pypdf 6.21.4, pypdfium2 5.13.0, reportlab 4.4.9,
+  lxml 6.1.1, NumPy 2.3.5, Pillow 13.0.0
+  LibreOffice 26.2.4.2, Writer lossless tagged PDF export with image
+  downsampling disabled. PDFium and Poppler used for visual proof checks.
+  Original archive input and figure ledgers can be verified from local files.
+
+Display specification
+  Base palette: navy #173B57, teal #007D80, ochre #B65A22,
+  purple #735B9A, ink #243341 and slate #74818A.
+  All figures are set at 170 mm. Letters and plate headings are at least 9 pt.
+  Base labels are at least 7 pt. Mathematical subscripts are scaled by the
+  math renderer. Subtle gridlines guide comparison. In the data, zero,
+  nonzero and undefined states keep their own visible encodings.
+  Five-fit summaries are the archived MEAN5 rows. Curves join measured
+  points, and short category offsets separate seed markers only.

@@ -1500,8 +1500,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9525,
-      "sha256": "4035a2404416fed269c80294d661f8704a8795e4a298e24ba4f020b07aa6db38",
+      "bytes": 9620,
+      "sha256": "53711616468158e00032aa8fdc645d6181de2f95d8ce5576103768405895e64a",
       "source_locator": "CURRENT_PUBLIC_RELEASE_DOCUMENT_OR_ENTRYPOINT",
       "original_sha256": null,
       "privacy_transform": "NONE",

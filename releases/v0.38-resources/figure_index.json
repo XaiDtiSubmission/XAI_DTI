@@ -1,0 +1,1274 @@
+{
+  "release": "v0.38-resources",
+  "rights": "CC BY 4.0 for project-owned material",
+  "source": "Accepted R2 figure artwork used in v0.38",
+  "figures": [
+    {
+      "figure_id": "Fig1",
+      "title": "Figure 1. Study design and the seven evaluation panels",
+      "alternative_text": "Figure 1. Readout refitting on frozen encoders, prediction cohorts, path panels, and candidate-ranking panels.",
+      "pdf": {
+        "path": "figures/main/Fig1.pdf",
+        "bytes": 61699,
+        "sha256": "0cbf741bfecc95ada806476f0157bd4358d5f8086446b4f11f74e223c1eba05e"
+      },
+      "png": {
+        "path": "figures/main/Fig1.png",
+        "bytes": 503897,
+        "sha256": "b199ba2a024e5ef7cb9c9e8f0b3f42bf3785e2b4aa3bebdb9e301c8181f18bfa"
+      }
+    },
+    {
+      "figure_id": "Fig2",
+      "title": "Figure 2. Original frozen-support predictive gains and anchored deletion",
+      "alternative_text": "Figure 2. Readout risk and anchored deletion comparisons",
+      "pdf": {
+        "path": "figures/main/Fig2.pdf",
+        "bytes": 56723,
+        "sha256": "2d7e24250b5fc2a1f1c9e29d9e7ecb1d903002ce01f6eadc5820762073c46a76"
+      },
+      "png": {
+        "path": "figures/main/Fig2.png",
+        "bytes": 247698,
+        "sha256": "b2c5f9414621b11ea1ce39f86a470bd5b760fb5d6cbf4d969cb8b2b8f96199fe"
+      }
+    },
+    {
+      "figure_id": "Fig3",
+      "title": "Figure 3. Original frozen-support complete-operation controls and harm",
+      "alternative_text": "Figure 3. Zero-response and permutation controls with loss decomposition",
+      "pdf": {
+        "path": "figures/main/Fig3.pdf",
+        "bytes": 61139,
+        "sha256": "af35551d700104bee49f1ac17aada2ff534b412e5c67ef55a4940b297e3fad7d"
+      },
+      "png": {
+        "path": "figures/main/Fig3.png",
+        "bytes": 239861,
+        "sha256": "ad037cae7bb790abd5fcaf0e96d72bc6dcfae4eac3cd1ffb78dc2517dfda3ff7"
+      }
+    },
+    {
+      "figure_id": "Fig4",
+      "title": "Figure 4. Original frozen-support response approximation across spans and functions",
+      "alternative_text": "Figure 4. GINE source-point approximation across spans on two path panels, with full-drug function comparisons and half-drug endpoint results",
+      "pdf": {
+        "path": "figures/main/Fig4.pdf",
+        "bytes": 58219,
+        "sha256": "4dd9de6eb68a473298a900e9a9834d0615fcf7d18a91bc26bf07d452c67c6786"
+      },
+      "png": {
+        "path": "figures/main/Fig4.png",
+        "bytes": 263202,
+        "sha256": "6a1337697e9110a05e25a2fd4890c5f010190644ba47bb04283a70acc1958c5c"
+      }
+    },
+    {
+      "figure_id": "S1A",
+      "title": "Figure S1A",
+      "alternative_text": "Figure S1A. GINE q component amplitudes M and U, with signed means.",
+      "pdf": {
+        "path": "figures/supplement/S1A.pdf",
+        "bytes": 73649,
+        "sha256": "53b76cdeec2c643ea13a3608a5f5d607f4cf0d10cfd88e8cb20eaf3a34f8d7ae"
+      },
+      "png": {
+        "path": "figures/supplement/S1A.png",
+        "bytes": 248839,
+        "sha256": "3c0e4c667d4c55382cda02872961cd58c245f1f52535149be921864485091986"
+      },
+      "plate_header": "Figure S1A — Component response amplitudes",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_13_supplement_figures_part_1.pdf",
+        "page": 1
+      }
+    },
+    {
+      "figure_id": "S1B",
+      "title": "Figure S1B",
+      "alternative_text": "Figure S1B. SMILES q component amplitudes M and U, with signed means.",
+      "pdf": {
+        "path": "figures/supplement/S1B.pdf",
+        "bytes": 72989,
+        "sha256": "79b03ae5827f1d1626a0934fb34d26608fa2121aca3bf7bbc03c60b2a2988310"
+      },
+      "png": {
+        "path": "figures/supplement/S1B.png",
+        "bytes": 249968,
+        "sha256": "a7a415ea7e855d17b6c9b289bea3a9714874c094fa44d6f3c87a7f8815f51932"
+      },
+      "plate_header": "Figure S1B — Component response amplitudes",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_13_supplement_figures_part_1.pdf",
+        "page": 2
+      }
+    },
+    {
+      "figure_id": "S1C",
+      "title": "Figure S1C",
+      "alternative_text": "Figure S1C. GINE basic-function amplitudes.",
+      "pdf": {
+        "path": "figures/supplement/S1C.pdf",
+        "bytes": 58559,
+        "sha256": "f39a5d6b63bc05fc41f36ac784ebadef1b388eace29beb81d65c3d4c4c90c8be"
+      },
+      "png": {
+        "path": "figures/supplement/S1C.png",
+        "bytes": 119718,
+        "sha256": "87556b038c6c66d6a30c96e7d7091aed934dc90b237b7001a8ab8084070045b9"
+      },
+      "plate_header": "Figure S1C — Basic function amplitudes",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_13_supplement_figures_part_1.pdf",
+        "page": 3
+      }
+    },
+    {
+      "figure_id": "S1D",
+      "title": "Figure S1D",
+      "alternative_text": "Figure S1D. SMILES basic-function amplitudes.",
+      "pdf": {
+        "path": "figures/supplement/S1D.pdf",
+        "bytes": 57252,
+        "sha256": "f67d718b8889d20e47d6e869b64ade1ec0ba076cd8417ee18728c6875fae46a2"
+      },
+      "png": {
+        "path": "figures/supplement/S1D.png",
+        "bytes": 120670,
+        "sha256": "8b0776b91f3597916da7d67909570c61f7270b34a58caf143be09643fcae4edc"
+      },
+      "plate_header": "Figure S1D — Basic function amplitudes",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_13_supplement_figures_part_1.pdf",
+        "page": 4
+      }
+    },
+    {
+      "figure_id": "S2A",
+      "title": "Figure S2A",
+      "alternative_text": "Figure S2A. GINE differences and strict sign flips across six quantities for q, q_bg and q_nl. The difference is the full protein-input-uniform result minus the full row-uniform result.",
+      "pdf": {
+        "path": "figures/supplement/S2A.pdf",
+        "bytes": 74736,
+        "sha256": "53463b0fe5efba32f94124fc8e1f786694800502981e953d8332279e87433920"
+      },
+      "png": {
+        "path": "figures/supplement/S2A.png",
+        "bytes": 276614,
+        "sha256": "5e434ad35e4a54ff6dc87fd5a0fec04229e43a588d261e914cc3ff294871f13d"
+      },
+      "plate_header": "Figure S2A — Six-target reference sensitivity",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_13_supplement_figures_part_1.pdf",
+        "page": 5
+      }
+    },
+    {
+      "figure_id": "S2B",
+      "title": "Figure S2B",
+      "alternative_text": "Figure S2B. SMILES differences and strict sign flips across six quantities for q, q_bg and q_nl. The difference is the full protein-input-uniform result minus the full row-uniform result.",
+      "pdf": {
+        "path": "figures/supplement/S2B.pdf",
+        "bytes": 74897,
+        "sha256": "01cb4c43e043cbc8324c146058f3bdc596c4cfa1ff20cc4869451d5430749c00"
+      },
+      "png": {
+        "path": "figures/supplement/S2B.png",
+        "bytes": 280356,
+        "sha256": "5f9fc861439f626984e467f3face927b0cac0915627c0bd1f844909cc2e344d3"
+      },
+      "plate_header": "Figure S2B — Six-target reference sensitivity",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_13_supplement_figures_part_1.pdf",
+        "page": 6
+      }
+    },
+    {
+      "figure_id": "S3A",
+      "title": "Figure S3A",
+      "alternative_text": "Figure S3A. GINE whole-GATE risks and gains for four scoring functions. This panel has no donor-reference axis.",
+      "pdf": {
+        "path": "figures/supplement/S3A.pdf",
+        "bytes": 55807,
+        "sha256": "a5b613093bf0d772b6789a7481bf3d9885a3ff1dd25385be46b3957d5634e60a"
+      },
+      "png": {
+        "path": "figures/supplement/S3A.png",
+        "bytes": 135758,
+        "sha256": "f6503faadced933b60a15c477e79e451f87a3ac56c7465606f5ea3345151df65"
+      },
+      "plate_header": "Figure S3A — Whole-GATE risks and gains",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_13_supplement_figures_part_1.pdf",
+        "page": 7
+      }
+    },
+    {
+      "figure_id": "S3B",
+      "title": "Figure S3B",
+      "alternative_text": "Figure S3B. SMILES whole-GATE risks and gains for four scoring functions. This panel has no donor-reference axis.",
+      "pdf": {
+        "path": "figures/supplement/S3B.pdf",
+        "bytes": 55996,
+        "sha256": "2603eb3200dd9f21805f0778f41e93f0d16ddc4f89249bcf327f632491fcbd41"
+      },
+      "png": {
+        "path": "figures/supplement/S3B.png",
+        "bytes": 137774,
+        "sha256": "bdf07bdc6b73beb86d2cef1dcd9d9f0c98a19341bcc6f307b5bfddf765151ae7"
+      },
+      "plate_header": "Figure S3B — Whole-GATE risks and gains",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_13_supplement_figures_part_1.pdf",
+        "page": 8
+      }
+    },
+    {
+      "figure_id": "S3C",
+      "title": "Figure S3C",
+      "alternative_text": "Figure S3C. GINE five risks and anchored contrasts on complete O_SRC under the full row-uniform reference.",
+      "pdf": {
+        "path": "figures/supplement/S3C.pdf",
+        "bytes": 58267,
+        "sha256": "631526ad1f3b63b756f3ef95b4c3390f10762260c49f841e58ff9afec4e70569"
+      },
+      "png": {
+        "path": "figures/supplement/S3C.png",
+        "bytes": 136309,
+        "sha256": "9224f7da26ac3636c0a265ce3c966c9f19efb73846a7746e570548874d4b2d6f"
+      },
+      "plate_header": "Figure S3C — Complete O_SRC risks and anchored contrasts",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_13_supplement_figures_part_1.pdf",
+        "page": 9
+      }
+    },
+    {
+      "figure_id": "S3D",
+      "title": "Figure S3D",
+      "alternative_text": "Figure S3D. SMILES five risks and anchored contrasts on complete O_SRC under the full row-uniform reference.",
+      "pdf": {
+        "path": "figures/supplement/S3D.pdf",
+        "bytes": 58477,
+        "sha256": "90fa0afd562b4053f9db9905cefa3a023cfc7c3dd56d9983e6ebb9d99a51e8ab"
+      },
+      "png": {
+        "path": "figures/supplement/S3D.png",
+        "bytes": 137353,
+        "sha256": "2fb8a7440119f2bb8e2df73b8e70bddfb391e959fa0aca2022dca63c2489f1eb"
+      },
+      "plate_header": "Figure S3D — Complete O_SRC risks and anchored contrasts",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_13_supplement_figures_part_1.pdf",
+        "page": 10
+      }
+    },
+    {
+      "figure_id": "S4A",
+      "title": "Figure S4A",
+      "alternative_text": "Figure S4A. GINE positive and negative loss magnitudes and sign masses under the full row-uniform reference.",
+      "pdf": {
+        "path": "figures/supplement/S4A.pdf",
+        "bytes": 47611,
+        "sha256": "b2bcacfa26e558bc5d1edf73fe65f0a15ffb5705e583d8a0260621be90d89629"
+      },
+      "png": {
+        "path": "figures/supplement/S4A.png",
+        "bytes": 134183,
+        "sha256": "349507ab5f100bf27375d811877c84b9b6a8cff5019c057533bccedee7c7436a"
+      },
+      "plate_header": "Figure S4A — Signed loss composition",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_13_supplement_figures_part_1.pdf",
+        "page": 11
+      }
+    },
+    {
+      "figure_id": "S4B",
+      "title": "Figure S4B",
+      "alternative_text": "Figure S4B. SMILES positive and negative loss magnitudes and sign masses under the full row-uniform reference.",
+      "pdf": {
+        "path": "figures/supplement/S4B.pdf",
+        "bytes": 47883,
+        "sha256": "c8b6de2e4d62d65dd43dee94eced6fa1553e388b25935d1cde12db1aaddf1df9"
+      },
+      "png": {
+        "path": "figures/supplement/S4B.png",
+        "bytes": 133644,
+        "sha256": "e39cceac6db69a45d7374a780c2b2943d1b213b81fa6e233a94dba1940821936"
+      },
+      "plate_header": "Figure S4B — Signed loss composition",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_13_supplement_figures_part_1.pdf",
+        "page": 12
+      }
+    },
+    {
+      "figure_id": "S4C",
+      "title": "Figure S4C",
+      "alternative_text": "Figure S4C. GINE two-reference changes, expressed as full protein-input-uniform minus full row-uniform, with the original FR30 M_I and D_ref fields.",
+      "pdf": {
+        "path": "figures/supplement/S4C.pdf",
+        "bytes": 58185,
+        "sha256": "c95cc5801c53c003aefde7227247fe8733632a1ba1952a5b5b8249cd6db3865f"
+      },
+      "png": {
+        "path": "figures/supplement/S4C.png",
+        "bytes": 163950,
+        "sha256": "2f59962d90b088d497c5d50907e7a0039ba324023dda6343bd603d672c05a8f2"
+      },
+      "plate_header": "Figure S4C — Signed loss reference sensitivity",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_14_supplement_figures_part_2.pdf",
+        "page": 1
+      }
+    },
+    {
+      "figure_id": "S4D",
+      "title": "Figure S4D",
+      "alternative_text": "Figure S4D. SMILES two-reference changes, expressed as full protein-input-uniform minus full row-uniform, with the original FR30 M_I and D_ref fields.",
+      "pdf": {
+        "path": "figures/supplement/S4D.pdf",
+        "bytes": 58287,
+        "sha256": "780953c2f4fef750d82fa4c21ab9b66e043d081e3deb8671bed523c33223251c"
+      },
+      "png": {
+        "path": "figures/supplement/S4D.png",
+        "bytes": 164614,
+        "sha256": "1ff2e9a10276ca7e629c442e65e1d39a28b57b1a436c427874d66163c339a711"
+      },
+      "plate_header": "Figure S4D — Signed loss reference sensitivity",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_14_supplement_figures_part_2.pdf",
+        "page": 2
+      }
+    },
+    {
+      "figure_id": "S5A",
+      "title": "Figure S5A",
+      "alternative_text": "Figure S5A. GINE results for four functions and three complete operations under the full row-uniform reference.",
+      "pdf": {
+        "path": "figures/supplement/S5A.pdf",
+        "bytes": 85746,
+        "sha256": "11ae87d90a03437fd4436ae9722dfc2c6307278394ab5e1e1b855ffc9581bb0c"
+      },
+      "png": {
+        "path": "figures/supplement/S5A.png",
+        "bytes": 257307,
+        "sha256": "dbe762d67cb3fd5a6805fac7f426c031e6db40d6cfe2617542476ea89a41e29b"
+      },
+      "plate_header": "Figure S5A — Complete-operation functions and controls",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_14_supplement_figures_part_2.pdf",
+        "page": 3
+      }
+    },
+    {
+      "figure_id": "S5B",
+      "title": "Figure S5B",
+      "alternative_text": "Figure S5B. GINE results for four functions and three complete operations under the full protein-input-uniform reference.",
+      "pdf": {
+        "path": "figures/supplement/S5B.pdf",
+        "bytes": 84108,
+        "sha256": "763bc928f08ed30d1cf7d6a46e4eac86fa282122e4d86ea7b5f0598cd699aae9"
+      },
+      "png": {
+        "path": "figures/supplement/S5B.png",
+        "bytes": 257233,
+        "sha256": "682c3786a4015e424b06840fede69715814ea1aace216b1a8dfe78df0b2514a5"
+      },
+      "plate_header": "Figure S5B — Complete-operation functions and controls",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_14_supplement_figures_part_2.pdf",
+        "page": 4
+      }
+    },
+    {
+      "figure_id": "S5C",
+      "title": "Figure S5C",
+      "alternative_text": "Figure S5C. SMILES results for four functions and three complete operations under the full row-uniform reference.",
+      "pdf": {
+        "path": "figures/supplement/S5C.pdf",
+        "bytes": 85603,
+        "sha256": "adaa8dadbab2b5d7a5a4b0de82d3546bd6db56816c82ab775d75305438db65ad"
+      },
+      "png": {
+        "path": "figures/supplement/S5C.png",
+        "bytes": 256844,
+        "sha256": "9bd445d46bfc920ad55fef712a47858e4667bdf894902197b9bad0cbf69bf970"
+      },
+      "plate_header": "Figure S5C — Complete-operation functions and controls",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_14_supplement_figures_part_2.pdf",
+        "page": 5
+      }
+    },
+    {
+      "figure_id": "S5D",
+      "title": "Figure S5D",
+      "alternative_text": "Figure S5D. SMILES results for four functions and three complete operations under the full protein-input-uniform reference.",
+      "pdf": {
+        "path": "figures/supplement/S5D.pdf",
+        "bytes": 84253,
+        "sha256": "d6b29c3a6c3cd27d27619be42e15cab06d8f113729a9ac10a5d6f8fda36ec8f0"
+      },
+      "png": {
+        "path": "figures/supplement/S5D.png",
+        "bytes": 256498,
+        "sha256": "9e629f58b85650b6cb5b9db28c5a83f7dd61a2278a0a131494286af5347cd841"
+      },
+      "plate_header": "Figure S5D — Complete-operation functions and controls",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_14_supplement_figures_part_2.pdf",
+        "page": 6
+      }
+    },
+    {
+      "figure_id": "S6A",
+      "title": "Figure S6A",
+      "alternative_text": "Figure S6A. GINE diagnostic carry differences on complete O_SRC with the full row-uniform reference, equal Kd/Ki weights, five fits and saved MEAN5.",
+      "pdf": {
+        "path": "figures/supplement/S6A.pdf",
+        "bytes": 74556,
+        "sha256": "c407b3ce68556033135f8288bf68e2d9ead4c0195071cd37a99790e06c3a0b04"
+      },
+      "png": {
+        "path": "figures/supplement/S6A.png",
+        "bytes": 163261,
+        "sha256": "19890cc74ac294de70f2f1c1b54182d64cba09db1f879e258d6b467473ffa376"
+      },
+      "plate_header": "Figure S6A — Diagnostic carry differences",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_14_supplement_figures_part_2.pdf",
+        "page": 7
+      }
+    },
+    {
+      "figure_id": "S6B",
+      "title": "Figure S6B",
+      "alternative_text": "Figure S6B. SMILES diagnostic carry differences on complete O_SRC with the full row-uniform reference, equal Kd/Ki weights, five fits and saved MEAN5.",
+      "pdf": {
+        "path": "figures/supplement/S6B.pdf",
+        "bytes": 74405,
+        "sha256": "ff45bae6315853763c7be5399cefcff65eb2db6a9826933ad53bbfbcf3629239"
+      },
+      "png": {
+        "path": "figures/supplement/S6B.png",
+        "bytes": 164547,
+        "sha256": "e1884802d8dcb3d70f1e2d65036a7738f7898239a2cf3f4e60db0330ba8b72ab"
+      },
+      "plate_header": "Figure S6B — Diagnostic carry differences",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_14_supplement_figures_part_2.pdf",
+        "page": 8
+      }
+    },
+    {
+      "figure_id": "S6C",
+      "title": "Figure S6C",
+      "alternative_text": "Figure S6C. All eight diagnostic class masses for GINE on complete O_SRC with the full row-uniform reference.",
+      "pdf": {
+        "path": "figures/supplement/S6C.pdf",
+        "bytes": 87683,
+        "sha256": "4f8b5aedc26c3140b92eb6f5bd0cd88cd1c596c25f46f4961b55a9e3f3495458"
+      },
+      "png": {
+        "path": "figures/supplement/S6C.png",
+        "bytes": 304894,
+        "sha256": "cf713b24d219ecd1e04a27ca56e5c1963c77aa8ef5c35b30a537d4cddc3857ba"
+      },
+      "plate_header": "Figure S6C — All eight diagnostic class masses",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_14_supplement_figures_part_2.pdf",
+        "page": 9
+      }
+    },
+    {
+      "figure_id": "S6D",
+      "title": "Figure S6D",
+      "alternative_text": "Figure S6D. All eight diagnostic class masses for SMILES on complete O_SRC with the full row-uniform reference.",
+      "pdf": {
+        "path": "figures/supplement/S6D.pdf",
+        "bytes": 88267,
+        "sha256": "708fb42fcc068a3bdd97ee6518b9659d1881969bbe96da5ee11189c964a35eb5"
+      },
+      "png": {
+        "path": "figures/supplement/S6D.png",
+        "bytes": 304325,
+        "sha256": "b0ee55d55ccf89ca30f56256f7d5e90d284181a24742ddccf0b444e5fab6a295"
+      },
+      "plate_header": "Figure S6D — All eight diagnostic class masses",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_14_supplement_figures_part_2.pdf",
+        "page": 10
+      }
+    },
+    {
+      "figure_id": "S6E",
+      "title": "Figure S6E",
+      "alternative_text": "Figure S6E. Harmful magnitudes across all eight diagnostic classes for GINE on complete O_SRC with the full row-uniform reference.",
+      "pdf": {
+        "path": "figures/supplement/S6E.pdf",
+        "bytes": 87462,
+        "sha256": "c8582b94016254ced93716dfb5dd6f4b29f2bc18afe669b58b01e9c87e6f5170"
+      },
+      "png": {
+        "path": "figures/supplement/S6E.png",
+        "bytes": 293894,
+        "sha256": "703fa69b96391ab774e7f622a18faab9e8e6da33a804226b95565838691761fd"
+      },
+      "plate_header": "Figure S6E — Diagnostic class harm contributions",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_14_supplement_figures_part_2.pdf",
+        "page": 11
+      }
+    },
+    {
+      "figure_id": "S6F",
+      "title": "Figure S6F",
+      "alternative_text": "Figure S6F. Harmful magnitudes across all eight diagnostic classes for SMILES on complete O_SRC with the full row-uniform reference.",
+      "pdf": {
+        "path": "figures/supplement/S6F.pdf",
+        "bytes": 87320,
+        "sha256": "c0186ebff17c4f1a2eb184c5543e19a814d17bbfe61e5f55efcf617202e5fd8b"
+      },
+      "png": {
+        "path": "figures/supplement/S6F.png",
+        "bytes": 307499,
+        "sha256": "b03b7658c03a67a41baf9d5dbe7a268a0050d5bed82f40406a53d83b04b2738b"
+      },
+      "plate_header": "Figure S6F — Diagnostic class harm contributions",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_14_supplement_figures_part_2.pdf",
+        "page": 12
+      }
+    },
+    {
+      "figure_id": "S6G",
+      "title": "Figure S6G. Complete-operation diagnostic accounts",
+      "alternative_text": "Figure S6G. Complete O_SRC, G/q, saved five-seed/equal-endpoint mean, full row-uniform reference. Helpful and harmful contributions, diagnostic versus saved Skill and all C0–C7 masses are preserved. B1/B2 are also displayed in main Fig.3B.",
+      "pdf": {
+        "path": "figures/supplement/fig-s6g.pdf",
+        "bytes": 59815,
+        "sha256": "535d7f0469081a40e4f7a334b53523d3b936ddb42742e24e10be047a2ab85a5f"
+      },
+      "png": {
+        "path": "figures/supplement/fig-s6g.png",
+        "bytes": 228223,
+        "sha256": "b18313f9b16dbbb096c6968f0c1caf1d61e73143863ca11cc23224e6ad5bc933"
+      },
+      "plate_header": "Figure S6G — Complete-operation diagnostic accounts",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_15_supplement_figures_part_3.pdf",
+        "page": 1
+      }
+    },
+    {
+      "figure_id": "S7A",
+      "title": "Figure S7A",
+      "alternative_text": "Figure S7A. Joint source mass, Skill contribution and deletion-gain contribution by sign for GINE on complete O_SRC with the full row-uniform reference.",
+      "pdf": {
+        "path": "figures/supplement/S7A.pdf",
+        "bytes": 82271,
+        "sha256": "98493f530f4844c6b98da7effa699c7d9926be52c6d0475962a6eab54459348f"
+      },
+      "png": {
+        "path": "figures/supplement/S7A.png",
+        "bytes": 319160,
+        "sha256": "ac672691e9edad95317e218f0374947b35329d00cf5f1911c9b02d7b68f29355"
+      },
+      "plate_header": "Figure S7A — Deletion gain and whole-q joint cells",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_15_supplement_figures_part_3.pdf",
+        "page": 2
+      }
+    },
+    {
+      "figure_id": "S7B",
+      "title": "Figure S7B",
+      "alternative_text": "Figure S7B. Joint source mass, Skill contribution and deletion-gain contribution by sign for SMILES on complete O_SRC with the full row-uniform reference.",
+      "pdf": {
+        "path": "figures/supplement/S7B.pdf",
+        "bytes": 82455,
+        "sha256": "bf0326f67e28376faaa27c434832be27c7df46b06ae3634857ea8ee70e4d9ba7"
+      },
+      "png": {
+        "path": "figures/supplement/S7B.png",
+        "bytes": 342639,
+        "sha256": "b8dd70e6b64dbce8febb3da1422537dd9c8065765d6b321c933c339645b8f08e"
+      },
+      "plate_header": "Figure S7B — Deletion gain and whole-q joint cells",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_15_supplement_figures_part_3.pdf",
+        "page": 3
+      }
+    },
+    {
+      "figure_id": "S7C",
+      "title": "Figure S7C",
+      "alternative_text": "Figure S7C. GINE paired h1 minus h0 loss accounts and signed residuals.",
+      "pdf": {
+        "path": "figures/supplement/S7C.pdf",
+        "bytes": 67266,
+        "sha256": "28f91f302556daca36b1ff2b2c4be170159773c88d7dce552e004ebe272974e6"
+      },
+      "png": {
+        "path": "figures/supplement/S7C.png",
+        "bytes": 214373,
+        "sha256": "ac9612cfba737435e47d598977220635f4d0e4b1fedf3e106da02e04e3adf3c9"
+      },
+      "plate_header": "Figure S7C — Paired h1 minus h0 loss accounts",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_15_supplement_figures_part_3.pdf",
+        "page": 4
+      }
+    },
+    {
+      "figure_id": "S7D",
+      "title": "Figure S7D",
+      "alternative_text": "Figure S7D. GINE paired h1 minus h_aff loss accounts and signed residuals.",
+      "pdf": {
+        "path": "figures/supplement/S7D.pdf",
+        "bytes": 67093,
+        "sha256": "420dc6de6c16ff139d9a50b4e5daa67a341491e1c9601a7a525126eae27a2f6a"
+      },
+      "png": {
+        "path": "figures/supplement/S7D.png",
+        "bytes": 214427,
+        "sha256": "8481697f9447a60e8cff10e753c1da88e2bd518c829478b0443d7e742355823c"
+      },
+      "plate_header": "Figure S7D — Paired h1 minus h_aff loss accounts",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_15_supplement_figures_part_3.pdf",
+        "page": 5
+      }
+    },
+    {
+      "figure_id": "S7E",
+      "title": "Figure S7E",
+      "alternative_text": "Figure S7E. SMILES paired h1 minus h0 loss accounts and signed residuals.",
+      "pdf": {
+        "path": "figures/supplement/S7E.pdf",
+        "bytes": 67522,
+        "sha256": "437ae148e95a445ff0861863d0a4e48f2c210ecfe02fc5b015ed45ea1e020d99"
+      },
+      "png": {
+        "path": "figures/supplement/S7E.png",
+        "bytes": 214537,
+        "sha256": "72b86c83d8e5e1bcc89403b62002e4d0d1c3fa7d21142c595cc33a79d19be916"
+      },
+      "plate_header": "Figure S7E — Paired h1 minus h0 loss accounts",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_15_supplement_figures_part_3.pdf",
+        "page": 6
+      }
+    },
+    {
+      "figure_id": "S7F",
+      "title": "Figure S7F",
+      "alternative_text": "Figure S7F. SMILES paired h1 minus h_aff loss accounts and signed residuals.",
+      "pdf": {
+        "path": "figures/supplement/S7F.pdf",
+        "bytes": 66943,
+        "sha256": "449978585eb5a69b5675b67efd4a1e7310341e5261a3f9bb292eb1e824492f4d"
+      },
+      "png": {
+        "path": "figures/supplement/S7F.png",
+        "bytes": 212628,
+        "sha256": "91455dcd2ddf0125e1139ba60c8d4797a3436448a5c5f6b8419d200803d5fea4"
+      },
+      "plate_header": "Figure S7F — Paired h1 minus h_aff loss accounts",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_15_supplement_figures_part_3.pdf",
+        "page": 7
+      }
+    },
+    {
+      "figure_id": "S7G",
+      "title": "Figure S7G. Source-level deletion gain and approximation coexistence",
+      "alternative_text": "Figure S7G. Complete O_SRC, G, saved five-seed/equal-endpoint mean, full row-uniform reference. g concerns bar_qI deletion and Skill_diag the entire q. Joint cells, original conditional nulls and saved marginals remain distinct, no causal mediation is inferred.",
+      "pdf": {
+        "path": "figures/supplement/fig-s7g.pdf",
+        "bytes": 77984,
+        "sha256": "4a2d9541c0be6c818b449ad01f62c2435010a5fe03c9351c1965b88a4bd8b648"
+      },
+      "png": {
+        "path": "figures/supplement/fig-s7g.png",
+        "bytes": 289884,
+        "sha256": "fcf010be013e37183fef9eadf35f960090e6dd93d5cf764558c24bd3d9b66d12"
+      },
+      "plate_header": "Figure S7G — Deletion gain and whole-q approximation",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_15_supplement_figures_part_3.pdf",
+        "page": 8
+      }
+    },
+    {
+      "figure_id": "S8A",
+      "title": "Figure S8A",
+      "alternative_text": "Figure S8A. GINE signed Skill across four functions under the restricted row-uniform reference.",
+      "pdf": {
+        "path": "figures/supplement/S8A.pdf",
+        "bytes": 69785,
+        "sha256": "2840d8b892275e73bb6f7e86cf03b674dbf05b9f9206826b8472ca87a429e63b"
+      },
+      "png": {
+        "path": "figures/supplement/S8A.png",
+        "bytes": 377718,
+        "sha256": "85ed0850614b23dafb81ad1e7765e49a5b31287318f9443e254ca43c59565f1c"
+      },
+      "plate_header": "Figure S8A — Function-self signed Skill across six spans",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_15_supplement_figures_part_3.pdf",
+        "page": 9
+      }
+    },
+    {
+      "figure_id": "S8B",
+      "title": "Figure S8B",
+      "alternative_text": "Figure S8B. GINE signed Skill across four functions under the restricted protein-input-uniform reference.",
+      "pdf": {
+        "path": "figures/supplement/S8B.pdf",
+        "bytes": 69637,
+        "sha256": "20c9c29bfd9fe18ee90328c174dcf1069d76f9163f462b16005d21e071bc96c4"
+      },
+      "png": {
+        "path": "figures/supplement/S8B.png",
+        "bytes": 379136,
+        "sha256": "1f04a990ce6950636cb9ee3e33e86f72040faa47f9163d8833daa8e26c092157"
+      },
+      "plate_header": "Figure S8B — Function-self signed Skill across six spans",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_15_supplement_figures_part_3.pdf",
+        "page": 10
+      }
+    },
+    {
+      "figure_id": "S8C",
+      "title": "Figure S8C",
+      "alternative_text": "Figure S8C. SMILES signed Skill across four functions under the restricted row-uniform reference.",
+      "pdf": {
+        "path": "figures/supplement/S8C.pdf",
+        "bytes": 69303,
+        "sha256": "a0663646caa943d356555254ff6dce24ecb7699568bfc029dc8116b02ec5791b"
+      },
+      "png": {
+        "path": "figures/supplement/S8C.png",
+        "bytes": 384183,
+        "sha256": "dce62bda9a0eb359e44dd6c012a73d4f7c0350c19abfa8b62142f5d6023fd3bf"
+      },
+      "plate_header": "Figure S8C — Function-self signed Skill across six spans",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_15_supplement_figures_part_3.pdf",
+        "page": 11
+      }
+    },
+    {
+      "figure_id": "S8D",
+      "title": "Figure S8D",
+      "alternative_text": "Figure S8D. SMILES signed Skill across four functions under the restricted protein-input-uniform reference.",
+      "pdf": {
+        "path": "figures/supplement/S8D.pdf",
+        "bytes": 68988,
+        "sha256": "ad81e405c65d6bf52d4c67f15a2093b6ee64fbd6abf0ce81b502fcceb3367a42"
+      },
+      "png": {
+        "path": "figures/supplement/S8D.png",
+        "bytes": 383072,
+        "sha256": "c823a6fd2d84c6ecda09e0979021c000f612bcd3c0b7a128990b953f5c4ff825"
+      },
+      "plate_header": "Figure S8D — Function-self signed Skill across six spans",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_15_supplement_figures_part_3.pdf",
+        "page": 12
+      }
+    },
+    {
+      "figure_id": "S9A",
+      "title": "Figure S9A",
+      "alternative_text": "Figure S9A. GINE paired Skill contrasts of h1 against h0 and h_aff under the restricted row-uniform reference, shown for all five fits and saved MEAN5.",
+      "pdf": {
+        "path": "figures/supplement/S9A.pdf",
+        "bytes": 55711,
+        "sha256": "0be01a6f20a3367b7662391cc0de2cd46b2179901cd33aeadd92a2aad5b96aa7"
+      },
+      "png": {
+        "path": "figures/supplement/S9A.png",
+        "bytes": 277235,
+        "sha256": "b9b589154bb0c415b8790f9b4034e26246ee22e8eaeefd81f33da70190a7fc74"
+      },
+      "plate_header": "Figure S9A — Paired Skill contrasts across six spans",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_16_supplement_figures_part_4.pdf",
+        "page": 1
+      }
+    },
+    {
+      "figure_id": "S9B",
+      "title": "Figure S9B",
+      "alternative_text": "Figure S9B. SMILES paired Skill contrasts of h1 against h0 and h_aff under the restricted row-uniform reference, shown for all five fits and saved MEAN5.",
+      "pdf": {
+        "path": "figures/supplement/S9B.pdf",
+        "bytes": 55217,
+        "sha256": "d410337383abe3524daa831c68cf3bd859be2b6356f3c1fe5b8822451e1c7314"
+      },
+      "png": {
+        "path": "figures/supplement/S9B.png",
+        "bytes": 260208,
+        "sha256": "b868512b27a32c8e0c1db36709609574f060d074e14c69ee98e78777023ae424"
+      },
+      "plate_header": "Figure S9B — Paired Skill contrasts across six spans",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_16_supplement_figures_part_4.pdf",
+        "page": 2
+      }
+    },
+    {
+      "figure_id": "S9C",
+      "title": "Figure S9C",
+      "alternative_text": "Figure S9C. GINE saved MEAN5 of E/λ and Skill/λ under the restricted row-uniform reference.",
+      "pdf": {
+        "path": "figures/supplement/S9C.pdf",
+        "bytes": 46178,
+        "sha256": "4ab6a4d12e3f4c9e8dab15e36553aaf371bdc5da8df93c653268d21429a21770"
+      },
+      "png": {
+        "path": "figures/supplement/S9C.png",
+        "bytes": 190329,
+        "sha256": "d79113019da04760a6d3ae54a99b56de6b067e902f7aedaa6e8f52a3e5c282df"
+      },
+      "plate_header": "Figure S9C — Saved span-normalized error and Skill",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_16_supplement_figures_part_4.pdf",
+        "page": 3
+      }
+    },
+    {
+      "figure_id": "S9D",
+      "title": "Figure S9D. Span-specific approximation error and zero-response error",
+      "alternative_text": "Figure S9D. Fixed 32-source/64-link panel, G/q, saved five-seed/equal-endpoint mean, restricted row-uniform reference. D/P/DP retain all six measured spans. E and B complement current Fig.4, this panel is distinct from the complete O_SRC mean.",
+      "pdf": {
+        "path": "figures/supplement/fig-s9d.pdf",
+        "bytes": 44196,
+        "sha256": "51d7c8756ba14a00591a308718d59c10751e516760ac1335022ba817b37cb7ba"
+      },
+      "png": {
+        "path": "figures/supplement/fig-s9d.png",
+        "bytes": 164284,
+        "sha256": "2f283bd0956d057905d3d5127e4a3e9946013ba220e87ad23d40de6e70978442"
+      },
+      "plate_header": "Figure S9D — Approximation error and zero-response error",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_16_supplement_figures_part_4.pdf",
+        "page": 4
+      }
+    },
+    {
+      "figure_id": "S10A",
+      "title": "Figure S10A",
+      "alternative_text": "Figure S10A. GINE q directional projections. Conditional source-aligned projection u and qualification mass are reported separately.",
+      "pdf": {
+        "path": "figures/supplement/S10A.pdf",
+        "bytes": 113852,
+        "sha256": "43f96afed5850dc3680ac55c2c20e8d86ab9c934ebf28376e4b01b7d94edb674"
+      },
+      "png": {
+        "path": "figures/supplement/S10A.png",
+        "bytes": 457781,
+        "sha256": "a719d8545cfb00077e49700f055d8a5d7ef235d157c6af8f8fcea1de738f3c5c"
+      },
+      "plate_header": "Figure S10A — Signed, magnitude and aligned projections",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_16_supplement_figures_part_4.pdf",
+        "page": 5
+      }
+    },
+    {
+      "figure_id": "S10B",
+      "title": "Figure S10B",
+      "alternative_text": "Figure S10B. GINE h1 directional projections. Conditional source-aligned projection u and qualification mass are reported separately.",
+      "pdf": {
+        "path": "figures/supplement/S10B.pdf",
+        "bytes": 113321,
+        "sha256": "c60f59be1d154e275b8bd9ee63758959c6665cc59b17e041d9f9f82b053ffb63"
+      },
+      "png": {
+        "path": "figures/supplement/S10B.png",
+        "bytes": 430437,
+        "sha256": "18d7fbe4ddd1f7f233aa940ae444baa8ecdf832b0ae976cba82487c9803f28e4"
+      },
+      "plate_header": "Figure S10B — Signed, magnitude and aligned projections",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_16_supplement_figures_part_4.pdf",
+        "page": 6
+      }
+    },
+    {
+      "figure_id": "S10C",
+      "title": "Figure S10C",
+      "alternative_text": "Figure S10C. SMILES q directional projections. Conditional source-aligned projection u and qualification mass are reported separately.",
+      "pdf": {
+        "path": "figures/supplement/S10C.pdf",
+        "bytes": 113964,
+        "sha256": "24e15d30d7bde203c2f4ff3272a0eb1a238562ff5e60a29193c12e1b5081aa21"
+      },
+      "png": {
+        "path": "figures/supplement/S10C.png",
+        "bytes": 474786,
+        "sha256": "f1df3c4c9893d2bb8d92e8ec6cc2b6bd5b4f40e0ec1c2a4ae62524f104e4fac8"
+      },
+      "plate_header": "Figure S10C — Signed, magnitude and aligned projections",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_16_supplement_figures_part_4.pdf",
+        "page": 7
+      }
+    },
+    {
+      "figure_id": "S10D",
+      "title": "Figure S10D",
+      "alternative_text": "Figure S10D. SMILES h1 directional projections. Conditional source-aligned projection u and qualification mass are reported separately.",
+      "pdf": {
+        "path": "figures/supplement/S10D.pdf",
+        "bytes": 113859,
+        "sha256": "0c3922d6502ddb0f5ad75fb56658ed6a7b22d964b755e14e962b2e735fe359ab"
+      },
+      "png": {
+        "path": "figures/supplement/S10D.png",
+        "bytes": 454109,
+        "sha256": "030e499beb56fd798dc7fd40eacea3b05d363833a70960abd4a73ef549560350"
+      },
+      "plate_header": "Figure S10D — Signed, magnitude and aligned projections",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_16_supplement_figures_part_4.pdf",
+        "page": 8
+      }
+    },
+    {
+      "figure_id": "S11A",
+      "title": "Figure S11A",
+      "alternative_text": "Figure S11A. GINE q same-path cells at saved MEAN5. Empty conditional cells are null.",
+      "pdf": {
+        "path": "figures/supplement/S11A.pdf",
+        "bytes": 84395,
+        "sha256": "4fd566082672e8511c188642c134dc07e8e071e69cec83895c9d641b1f94227c"
+      },
+      "png": {
+        "path": "figures/supplement/S11A.png",
+        "bytes": 393868,
+        "sha256": "c82f839b774c4994fa0d9026733815e26b999dfff87645951da616914f6228d4"
+      },
+      "plate_header": "Figure S11A — Same-path class and reversal cells",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_16_supplement_figures_part_4.pdf",
+        "page": 9
+      }
+    },
+    {
+      "figure_id": "S11B",
+      "title": "Figure S11B",
+      "alternative_text": "Figure S11B. SMILES q same-path cells at saved MEAN5. Empty conditional cells are null.",
+      "pdf": {
+        "path": "figures/supplement/S11B.pdf",
+        "bytes": 84506,
+        "sha256": "67d41f0e1b5184765c98a0d5d02b472c5d4b10ca21b5acc4c521166deeefdb39"
+      },
+      "png": {
+        "path": "figures/supplement/S11B.png",
+        "bytes": 397583,
+        "sha256": "87496af63ef66447cb8eed2fb4a3114ab4bc8edc193a79b9cdf7d63c234a8945"
+      },
+      "plate_header": "Figure S11B — Same-path class and reversal cells",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_16_supplement_figures_part_4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "figure_id": "S11C",
+      "title": "Figure S11C",
+      "alternative_text": "Figure S11C. GINE first-observed reversal histograms for four functions, shown as the saved MEAN5 with equal Kd and Ki weights and the restricted row-uniform reference. The five individual seed layers are in Data S6 (Additional file 7).",
+      "pdf": {
+        "path": "figures/supplement/S11C.pdf",
+        "bytes": 74223,
+        "sha256": "f1d615f5aecb0395a688c7c3b907dbb1638e9013e986c598b127a79d46f98561"
+      },
+      "png": {
+        "path": "figures/supplement/S11C.png",
+        "bytes": 249251,
+        "sha256": "a77514fa4a82885db3281347e8030f5b959843b95feaa04f02169c1c080d960c"
+      },
+      "plate_header": "Figure S11C — First observed reversal across four functions",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_16_supplement_figures_part_4.pdf",
+        "page": 11
+      }
+    },
+    {
+      "figure_id": "S11D",
+      "title": "Figure S11D",
+      "alternative_text": "Figure S11D. SMILES first-observed reversal histograms for four functions, shown as the saved MEAN5 with equal Kd and Ki weights and the restricted row-uniform reference. The five individual seed layers are in Data S6 (Additional file 7).",
+      "pdf": {
+        "path": "figures/supplement/S11D.pdf",
+        "bytes": 73908,
+        "sha256": "9207a20b2fb1e082aa7c4e7f198d83b55529f7965f8a3dc15cb5844c4ad4a534"
+      },
+      "png": {
+        "path": "figures/supplement/S11D.png",
+        "bytes": 239894,
+        "sha256": "f84217b51ea75f49c46ca3a189866ea41cf9dcf04f2ee16d8068c5b4f0fcd0cc"
+      },
+      "plate_header": "Figure S11D — First observed reversal across four functions",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_17_supplement_figures_part_5.pdf",
+        "page": 1
+      }
+    },
+    {
+      "figure_id": "S12A",
+      "title": "Figure S12A",
+      "alternative_text": "Figure S12A. GINE increment and projected-area cancellation.",
+      "pdf": {
+        "path": "figures/supplement/S12A.pdf",
+        "bytes": 78544,
+        "sha256": "8b88691f005da4b8bacc41b451b4980f1ff93b3b43f372f894b7785dfc1f8a37"
+      },
+      "png": {
+        "path": "figures/supplement/S12A.png",
+        "bytes": 241156,
+        "sha256": "07a8e3d89ed4b94899c50e6c4c895dac61b1e269d57710eb2585e844ffda3552"
+      },
+      "plate_header": "Figure S12A — Increment and projected-area cancellation",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_17_supplement_figures_part_5.pdf",
+        "page": 2
+      }
+    },
+    {
+      "figure_id": "S12B",
+      "title": "Figure S12B",
+      "alternative_text": "Figure S12B. SMILES increment and projected-area cancellation.",
+      "pdf": {
+        "path": "figures/supplement/S12B.pdf",
+        "bytes": 77716,
+        "sha256": "240bb405eebbe5703c48cdb82263ecd3a8ea800774fcf8e9063bb046a77dcc9b"
+      },
+      "png": {
+        "path": "figures/supplement/S12B.png",
+        "bytes": 239523,
+        "sha256": "41c4bdb60d03903ca6a867f1e1fd04868067e4f905687f7351bf86e5b00dc2b2"
+      },
+      "plate_header": "Figure S12B — Increment and projected-area cancellation",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_17_supplement_figures_part_5.pdf",
+        "page": 3
+      }
+    },
+    {
+      "figure_id": "S12C",
+      "title": "Figure S12C",
+      "alternative_text": "Figure S12C. GINE cancellation in the readout difference q.",
+      "pdf": {
+        "path": "figures/supplement/S12C.pdf",
+        "bytes": 74682,
+        "sha256": "e1274420caf15fbe3f711e861469ad2e3053496461544c006b0983b4d5e8bfd9"
+      },
+      "png": {
+        "path": "figures/supplement/S12C.png",
+        "bytes": 343494,
+        "sha256": "ffe4ad1c2ac1c8fbec6dbd4a20c63cc4d0960fef3ba675685df6c45b29f64335"
+      },
+      "plate_header": "Figure S12C — Cancellation in the readout difference q",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_17_supplement_figures_part_5.pdf",
+        "page": 4
+      }
+    },
+    {
+      "figure_id": "S12D",
+      "title": "Figure S12D",
+      "alternative_text": "Figure S12D. SMILES cancellation in the readout difference q.",
+      "pdf": {
+        "path": "figures/supplement/S12D.pdf",
+        "bytes": 74570,
+        "sha256": "97b9ac4812546bafe0de40c4f2a6df5c5baaa6fa17788f3c5b9228a0019f1117"
+      },
+      "png": {
+        "path": "figures/supplement/S12D.png",
+        "bytes": 342846,
+        "sha256": "2fcba4802d743ceb35a59220bd0cbe9674828691a999f80ce88cf461824df1e9"
+      },
+      "plate_header": "Figure S12D — Cancellation in the readout difference q",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_17_supplement_figures_part_5.pdf",
+        "page": 5
+      }
+    },
+    {
+      "figure_id": "S13",
+      "title": "Figure S13. Source-point response approximation across functions and spans",
+      "alternative_text": "Figure S13. Expanded fixed-path Skill and paired contrasts for drug, protein and joint displacements",
+      "pdf": {
+        "path": "figures/supplement/S13.pdf",
+        "bytes": 53831,
+        "sha256": "503732be2f20a6b4dad43401d1b76ba346434d5378cfcc1fc228bbb092557b85"
+      },
+      "png": {
+        "path": "figures/supplement/S13.png",
+        "bytes": 289280,
+        "sha256": "f69a2436413d971caa6b7b36e60a4dfe36ed53c1aa2275d9255e5b7d32153ac3"
+      },
+      "plate_header": "Figure S13 — Signed Skill and paired contrasts across spans",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_17_supplement_figures_part_5.pdf",
+        "page": 6
+      }
+    },
+    {
+      "figure_id": "S14",
+      "title": "Figure S14. Directional projections on the original path panel",
+      "alternative_text": "Figure S14. Signed projection, magnitude, source alignment and qualification mass",
+      "pdf": {
+        "path": "figures/supplement/S14.pdf",
+        "bytes": 57532,
+        "sha256": "9b278cd68782932394e9d05d931afb96626dddfa085182b5f2af0b37db649267"
+      },
+      "png": {
+        "path": "figures/supplement/S14.png",
+        "bytes": 265426,
+        "sha256": "fa5922ac1ab1a051fa4b081dc0a795f9fb7003036d0fa39c4907b633b0ae38b7"
+      },
+      "plate_header": "Figure S14 — Directional projections and qualification",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_17_supplement_figures_part_5.pdf",
+        "page": 7
+      }
+    },
+    {
+      "figure_id": "S15",
+      "title": "Figure S15. Sampled reversals and complete-span outcome classes",
+      "alternative_text": "Figure S15. Joint outcome classes and sampled reversals on original paths",
+      "pdf": {
+        "path": "figures/supplement/S15.pdf",
+        "bytes": 81492,
+        "sha256": "10ebc1efcb69bba010bc5b9605b043c14f22fc87d9c3bfe52694ec7e9f96c03b"
+      },
+      "png": {
+        "path": "figures/supplement/S15.png",
+        "bytes": 352515,
+        "sha256": "5aa6d74ffa7b263fb532c725606eb218712c15cd4d31a15dacd7331e72e20ba4"
+      },
+      "plate_header": "Figure S15 — Sampled reversals and complete-span outcome classes",
+      "volume_page": {
+        "path": "figures/volumes/Additional_file_17_supplement_figures_part_5.pdf",
+        "page": 8
+      }
+    }
+  ],
+  "supplementary_volumes": [
+    {
+      "additional_file_number": 13,
+      "pdf": {
+        "path": "figures/volumes/Additional_file_13_supplement_figures_part_1.pdf",
+        "bytes": 731532,
+        "sha256": "3f679668cf4eb1f379d59de4cd4da98fb9ccc5ee67cb79c3452cd46c922b4ea2"
+      },
+      "figure_ids_in_page_order": [
+        "S1A",
+        "S1B",
+        "S1C",
+        "S1D",
+        "S2A",
+        "S2B",
+        "S3A",
+        "S3B",
+        "S3C",
+        "S3D",
+        "S4A",
+        "S4B"
+      ]
+    },
+    {
+      "additional_file_number": 14,
+      "pdf": {
+        "path": "figures/volumes/Additional_file_14_supplement_figures_part_2.pdf",
+        "bytes": 948637,
+        "sha256": "92b4eb68981bc7d8eb8a6431bf388bee81bea0d53fe5f61095a57c8c4a6a5dfb"
+      },
+      "figure_ids_in_page_order": [
+        "S4C",
+        "S4D",
+        "S5A",
+        "S5B",
+        "S5C",
+        "S5D",
+        "S6A",
+        "S6B",
+        "S6C",
+        "S6D",
+        "S6E",
+        "S6F"
+      ]
+    },
+    {
+      "additional_file_number": 15,
+      "pdf": {
+        "path": "figures/volumes/Additional_file_15_supplement_figures_part_3.pdf",
+        "bytes": 845352,
+        "sha256": "e106de5e38d69c09014b5a50dda19d7d58b7006868b5f3ecd0fcd2d17e6347f0"
+      },
+      "figure_ids_in_page_order": [
+        "S6G",
+        "S7A",
+        "S7B",
+        "S7C",
+        "S7D",
+        "S7E",
+        "S7F",
+        "S7G",
+        "S8A",
+        "S8B",
+        "S8C",
+        "S8D"
+      ]
+    },
+    {
+      "additional_file_number": 16,
+      "pdf": {
+        "path": "figures/volumes/Additional_file_16_supplement_figures_part_4.pdf",
+        "bytes": 897310,
+        "sha256": "5222f3743f6b4a759b73bb8cb12f989ee4d66fc672c3b1cc18d5c93950443e11"
+      },
+      "figure_ids_in_page_order": [
+        "S9A",
+        "S9B",
+        "S9C",
+        "S9D",
+        "S10A",
+        "S10B",
+        "S10C",
+        "S10D",
+        "S11A",
+        "S11B",
+        "S11C"
+      ]
+    },
+    {
+      "additional_file_number": 17,
+      "pdf": {
+        "path": "figures/volumes/Additional_file_17_supplement_figures_part_5.pdf",
+        "bytes": 569542,
+        "sha256": "34421c79f636d17528c38f904073d8d39df726df68598722a3e3d40c3ce062a2"
+      },
+      "figure_ids_in_page_order": [
+        "S11D",
+        "S12A",
+        "S12B",
+        "S12C",
+        "S12D",
+        "S13",
+        "S14",
+        "S15"
+      ]
+    }
+  ]
+}

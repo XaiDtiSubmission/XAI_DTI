@@ -1,0 +1,3 @@
+# Pack 01 TRPV1 label contribution
+
+`trpv1_contribution_v0_29.json` records the unique frozen Kd group, the corresponding ChEMBL 37 activity and assay, and the lineage checks against the screened pool, archived Pack 01, V0 samples and original label projection. It preserves archive identities by SHA-256 and byte count. The archived group had one numeric contribution, so excluding it reduced the Kd denominator from 1,000 to 999. The entry `targeted_source_adjudication` in `pack01_provenance_audit_v0_26.json` describes the discrepancy and cites the source experiment. Additional file 9 contains the numerical comparison.

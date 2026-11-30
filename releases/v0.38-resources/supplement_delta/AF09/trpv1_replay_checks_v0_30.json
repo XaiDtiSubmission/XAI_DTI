@@ -1,0 +1,80 @@
+{
+  "scope": "single-group exclusion using the original frozen prediction streams and calibration functions",
+  "archived_counts": {
+    "total": 5000,
+    "Kd": 1000,
+    "Ki": 4000
+  },
+  "single_group_excluded_counts": {
+    "total": 4999,
+    "Kd": 999,
+    "Ki": 4000
+  },
+  "baseline_binary64_matches": 224,
+  "baseline_max_abs_difference": 0.0,
+  "ki_binary64_matches": 84,
+  "formula_check_fields": 252,
+  "formula_check_max_abs_difference": 4.440892098500626e-16,
+  "formula_relative_tolerance": 1e-12,
+  "fit_EBMAE_contrast_direction_counts": {
+    "G": {
+      "A": {
+        "archived_5000": {
+          "OBSERVED_NEGATIVE": 5
+        },
+        "exclude_trpv1_4999": {
+          "OBSERVED_NEGATIVE": 5
+        }
+      },
+      "J_aff": {
+        "archived_5000": {
+          "OBSERVED_NEGATIVE": 5
+        },
+        "exclude_trpv1_4999": {
+          "OBSERVED_NEGATIVE": 5
+        }
+      },
+      "J_1d": {
+        "archived_5000": {
+          "OBSERVED_NEGATIVE": 5
+        },
+        "exclude_trpv1_4999": {
+          "OBSERVED_NEGATIVE": 5
+        }
+      }
+    },
+    "S": {
+      "A": {
+        "archived_5000": {
+          "OBSERVED_NEGATIVE": 5
+        },
+        "exclude_trpv1_4999": {
+          "OBSERVED_NEGATIVE": 5
+        }
+      },
+      "J_aff": {
+        "archived_5000": {
+          "OBSERVED_NEGATIVE": 5
+        },
+        "exclude_trpv1_4999": {
+          "OBSERVED_NEGATIVE": 5
+        }
+      },
+      "J_1d": {
+        "archived_5000": {
+          "OBSERVED_NEGATIVE": 5
+        },
+        "exclude_trpv1_4999": {
+          "OBSERVED_NEGATIVE": 5
+        }
+      }
+    }
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "1.26.4",
+    "platform": "arm64"
+  },
+  "changed_contrast_directions": 0,
+  "visibility": "table display values and aggregate verification counts"
+}

@@ -1,0 +1,64 @@
+{
+  "schema": "xai-dti-resource-release/1",
+  "tag": "v0.38-resources",
+  "study_resource_version": "0.38",
+  "date": "2026-11-30",
+  "baseline_commit": "49695480dfcb881801ff5c70cdb6bddb243914f0",
+  "base_releases": [
+    "v0.23-r01.1",
+    "v0.23-r01.2"
+  ],
+  "file_counts": {
+    "numbered_saved_data_archives": 12,
+    "saved_data_members": 96,
+    "current_delta_members": 13,
+    "figure_plates": 59,
+    "figure_volumes": 5,
+    "figure_asset_files": 123,
+    "archived_plot_scripts": 3
+  },
+  "assets": [
+    {
+      "name": "XAI_DTI_v0.38_figures.zip",
+      "bytes": 21206713,
+      "sha256": "c281da7c8d28c393d568e468fb05ab53d069bbf943cf068161813745a66d332c"
+    },
+    {
+      "name": "XAI_DTI_v0.38_saved_data.zip",
+      "bytes": 6850267,
+      "sha256": "1475becd70df345140692982200243f0d87432c9f3bd040c79786e24b12d38fa"
+    },
+    {
+      "name": "SHA256SUMS",
+      "bytes": 187,
+      "sha256": "6db098c378e664b3d982ad7847c78a293ecdb3d672fd91c8ff71367f3b0d041b"
+    }
+  ],
+  "archived_plotting": [
+    {
+      "path": "plotting/main_figures.py",
+      "bytes": 33276,
+      "sha256": "be30416bbaeb8e37b3d422db19c5a2e2b736ef81df51caf439028454aea738ff",
+      "license": "MIT"
+    },
+    {
+      "path": "plotting/supplement_early.py",
+      "bytes": 48132,
+      "sha256": "fc289eb03e1e8bf122fb45e9a66fe2015ad4a6ec2e7b1d29bd374457c5d02f48",
+      "license": "MIT"
+    },
+    {
+      "path": "plotting/supplement_late.py",
+      "bytes": 39273,
+      "sha256": "b7e9900d7750bac05afdc8358a6ad356429a1b6ce9adbc49465d66ba77bc940f",
+      "license": "MIT"
+    },
+    {
+      "path": "plotting/runtime.txt",
+      "bytes": 1486,
+      "sha256": "ff9991a808c91afa5b7d12b0985a212fb31a8ff9ce77ef8fd4243b8e11ab9dea",
+      "license": "MIT"
+    }
+  ],
+  "study_runs_performed": 0
+}

@@ -1,0 +1,108 @@
+{
+  "schema": "bmc-pack01-archival-provenance/0.26",
+  "review_date": "2026-11-26",
+  "claim_scope": "Original frozen Pack 01 prediction evaluation and its registered source and model history, Supplementary S9.1",
+  "decision": "ARCHIVED_SCOPE_VERIFIED_ONE_SOURCE_TARGET_DISCREPANCY_QUALIFIED",
+  "source_versions": {
+    "papyrus": "Papyrus++ 2024.2, Zenodo record 13987985",
+    "native_chembl_release": "ChEMBL 37",
+    "native_chembl_sqlite_sha256": "4be13df3b68e25dcd0bff44bf094033b5aebe98f415acdc8c1cdf380e0c15142",
+    "native_chembl_sqlite_bytes": 30480314368,
+    "source_admission": "v1.60.3, using ChEMBL 37-derived native catalogues bound by the v1.60.2 preflight",
+    "packaging": "packages_v1_61 Pack 01, delivery interface v1.62",
+    "native_catalogue_role": "All 5,590 retained Papyrus locators matched the frozen BASE catalogue and the native source records. No EXT catalogue rows entered Pack 01.",
+    "separate_R01_scope": "R01 linked the sources needed to reconstruct 116 labels for a public replay from saved predictions. The original native snapshot and actual inputs were confirmed separately against the contemporary build and evaluation archive."
+  },
+  "admission": {
+    "papyrus_source_rows": 707461,
+    "exact_Kd_Ki_assertions": {"total": 402514, "Kd": 62079, "Ki": 340435},
+    "assertions_after_conservative_overlap_screen": {"total": 47188, "Kd": 10823, "Ki": 36365},
+    "exact_assertion_dispositions": {
+      "known_baseline_overlap": 355326,
+      "pending_native_activity_link": 13421,
+      "pending_primary_report_link": 500,
+      "otherwise_not_admitted": 2384,
+      "batch_admitted": 30883
+    },
+    "batch_admitted_assertions": {"total": 30883, "Kd": 5761, "Ki": 25122},
+    "papyrus_supported_groups": {"total": 27922, "Kd": 4585, "Ki": 23337},
+    "eligible_groups_after_inherited_evidence": {"total": 27945, "Kd": 4608, "Ki": 23337},
+    "units": "Assertion counts describe Papyrus endpoint statements. Group counts describe comparison parent, reference target and endpoint. The 116 inherited groups are included in the eligible pool and in Pack 01. The inherited evidence adds 23 eligible DCAF1 Kd groups without batch support."
+  },
+  "locked_pack": {
+    "groups": {"total": 5000, "Kd": 1000, "Ki": 4000},
+    "papyrus_supported_groups": {"total": 4977, "Kd": 977, "Ki": 4000},
+    "inherited_only_groups": {"total": 23, "Kd": 23, "Ki": 0},
+    "native_activity_records": 5554,
+    "numeric_contributions_saved_count": 5574,
+    "pack_linked_papyrus_assertions": 5590,
+    "distinct_native_activities_linked_to_those_assertions": 5531,
+    "sample_keys_missing_from_original_pool": 0,
+    "activity_memberships_missing_from_original_pool": 0,
+    "failures_at_separate_common_input_gate": 0
+  },
+  "input_binding": {
+    "native_activity_structure_and_target_identity_matches": 5554,
+    "frozen_evaluation_rows_matching_exact_packaged_molecule_reference_sequence_and_input_hashes": 5000,
+    "inherited_records_matching_the_reviewed_reference_input_and_source_locator": 116,
+    "batch_records": 5438,
+    "batch_canonical_structure_literals_matching_the_sourced_form_exactly": 5435,
+    "batch_retained_comparison_parent_form_literals_with_same_saved_full_InChIKey": 3,
+    "interpretation": "The retained alternative comparison-parent strings have a recorded source-native form and parent form. Model sequence and source reference target matches describe the archived inputs. Experimental construct and completeness of stereochemical assignment are outside this verification."
+  },
+  "evaluation_seal": {
+    "run": "iv20261101_frozen_pack01_v05_r01",
+    "closed_at_utc": "2026-11-01T02:31:49Z",
+    "pack_manifest_sha256": "2fea8514eeb17a1c55e27abd49c9a0d6728c1a36f9dc6e902cf25288b7bc25bd",
+    "archived_v0_input_file_sha256": "f359ddb316e5b1d6feae7b0edae1dfbed2b7a7fff98d1a3017239ec2012111b8",
+    "v0_completion_sha256_bound_in_v1": "05256e5a5815d0b887ef598ada42565f1449968f57a90f509e983cfcfa139917",
+    "v0_v1_v2_row_digest": "8a66deafb47bf716c355f1eda4ff839182763cae2f8a504a3cff5b0b678fe994",
+    "prediction_streams_in_seal": 20,
+    "truth_values_in_prediction_seal": false,
+    "saved_fit_only_calibration_slots": 40,
+    "original_scientific_PASS": false
+  },
+  "historical_screen": {
+    "basis": "Registered MODEL_FIT, MODEL_SELECT and development-exposed MODEL_GATE support, saved input and entity identities, named source records and registered prior events.",
+    "saved_input_and_entity_key_entries": 222800,
+    "registered_exposure_events": 11,
+    "registered_cases": 157,
+    "registered_protocols": 341,
+    "screened_pack_activity_records": 5554,
+    "saved_known_entity_pair_overlap_flags": 0,
+    "saved_exact_input_pair_overlap_flags": 0,
+    "saved_shared_compound_unmapped_old_target_flags": 0,
+    "members_with_a_recorded_chemical_alias_owner": 208,
+    "all_history_use_certification": "NOT_CERTIFIED",
+    "interpretation": "The audit verifies frozen membership and saved screen flags. The registered screen permitted single-entity sharing. Actual use outside registered evidence and unmaterialized older identities remain unknown."
+  },
+  "targeted_source_adjudication": {
+    "affected_groups": {"Kd": 1, "Ki": 0, "total": 1},
+    "affected_group_native_activity_memberships": 1,
+    "source_identity": "ChEMBL 37 activity 15729198 (ChEMBL assay CHEMBL3626965)",
+    "frozen_identity": "Human TRPV1 (Q8NER1), Kd",
+    "review_doi_and_location": "10.1039/C4MD00255E, Section 2.2.4",
+    "experiment_doi_and_location": "10.1038/nchembio.712, Figure 2e and Online Methods",
+    "source_interpretation": "The database-linked review reports the LPA concentration–activation parameter as Kd. The underlying experiment used heterologously expressed rat TRPV1 and a fit to channel current.",
+    "current_report": "The original risk is still the estimate on the archived 5,000 groups and includes the discrepant group. The effect of removing it was not estimated.",
+    "single_case_exclusion_comparison_scope_if_evaluated": {"Kd": 999, "Ki": 4000, "total": 4999},
+    "source_corrected_risk_claim": "NOT_MADE"
+  },
+  "later_study": {
+    "purpose": "Separate retraining study with cross-endpoint hard dependency components and predefined role quarantine.",
+    "split_closed_at_utc": "2026-11-01T09:31:34Z",
+    "pack01_groups_by_role": {"QUARANTINE": 176, "TRAIN": 4345, "TUNE_VALIDATION": 479, "MAIN_TEST": 0, "FINAL_RECHECK": 0},
+    "quarantine_endpoint_counts": {"Kd": 32, "Ki": 144},
+    "targeted_case": "The group with the TRPV1 source–target discrepancy belonged to a singleton TRAIN component in the later study. The database input match remains verified.",
+    "full_member_branch": "NOT_TRIGGERED_BY_ARCHIVED_FINDINGS",
+    "earlier_cohort_for_reported_risk": 5000,
+    "individual_early_history_of_later_quarantined_members": "NOT_VERIFIED"
+  },
+  "audit_actions": {
+    "new_model_forward_or_AD_calls": 0,
+    "new_model_fits_or_calibrations": 0,
+    "prediction_risk_recomputations": 0,
+    "new_inferential_statistics": false,
+    "row_level_inputs_or_labels_in_this_summary": false
+  }
+}

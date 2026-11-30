@@ -1,0 +1,677 @@
+{
+  "status": "QUALIFIED_TARGETED_R03_REVIEW_AND_FROZEN_SENSITIVITY_ACCEPTED",
+  "counts": {
+    "target_groups": 54,
+    "label_contributions": 117,
+    "evidence_units": 117,
+    "historical_roles": {
+      "MODEL_FIT": 39,
+      "MODEL_GATE": 14,
+      "MODEL_SELECT": 1
+    },
+    "R02_excluded_groups": 42,
+    "R02_excluded_contributions": 86,
+    "R02_retained_GATE_groups": 12,
+    "R02_retained_GATE_endpoints": {
+      "Kd": 9,
+      "Ki": 3
+    },
+    "R02_retained_comparison_to_selected": {
+      "no_full_chiral_match": 8,
+      "different_stereo_specification": 4
+    },
+    "R02_retained_contributions_comparison_to_selected": {
+      "EXACT_TEXT": 17,
+      "STEREO_DIFFERENCE_NO_FULL_CHIRAL_MATCH": 8,
+      "SOURCE_STEREO_PARTIAL": 2,
+      "SELECTED_STEREO_PARTIAL": 4
+    },
+    "all_groups_comparison_to_selected": {
+      "SELECTED_STEREO_PARTIAL": 4,
+      "SOURCE_STEREO_PARTIAL": 2,
+      "STEREO_DIFFERENCE_NO_FULL_CHIRAL_MATCH": 48
+    },
+    "groups_with_separately_measured_stereochemical_preparations": 8,
+    "CBLC_to_CBL_target_discrepancy_groups": 5,
+    "PI3K_regulatory_chain_only_groups": 1
+  },
+  "method": {
+    "comparability": "Canonical text matching and archive links do not decide compound form, assay construct, enantiopurity, mixture, epimerization, tautomer state, or identity of the assayed preparation.",
+    "q06": "Preserve exact-record prior target adjudication separately from source chemistry. A compound alias or matched numeric cell alone does not independently identify the tested stereochemical form.",
+    "rdkit_reference": "https://www.rdkit.org/docs/RDKit_Book.html#stereochemistry",
+    "stereo_only": "Compare canonical graph after RemoveStereochemistry with charges, fragments and isotopes retained, then check chirality-aware matches in both directions at equal full graph size. A one-way match establishes an encoding difference in stereo specificity. A failure in both directions flags different stereo constraints without establishing an assay entity or excluding all possible completions of both encodings.",
+    "strict_representation": "RDKit sanitized canonical CXSMILES with enhanced stereo, ignoring atom maps; no salt stripping, charge normalization, isotope removal, or tautomer normalization"
+  },
+  "runtime": {
+    "legacy_stereo_perception": true,
+    "pyarrow": "16.1.0",
+    "python": "3.12.14",
+    "rdkit": "2025.03.5"
+  },
+  "primary_evidence": {
+    "exact_source_bridge_for_seven_groups": {
+      "groups": [
+        {
+          "patent": "US12187709",
+          "examples": [
+            334,
+            335
+          ],
+          "endpoint": "Kd",
+          "stereochemical_evidence": "DISTINCT_NAMED_STEREO_CONFIGURATION_DOCUMENTED",
+          "target_evidence": "TARGET_GENE_MATCH_EXACT_ASSAY_CONSTRUCT_COMPARABILITY_UNCERTIFIED"
+        },
+        {
+          "patent": "US12187709",
+          "examples": [
+            63,
+            64
+          ],
+          "endpoint": "Kd",
+          "stereochemical_evidence": "DISTINCT_NAMED_STEREO_CONFIGURATION_DOCUMENTED",
+          "target_evidence": "PRIMARY_ASSAY_HUMAN_CBL_ARCHIVE_HUMAN_CBLC_TARGET_CONTRADICTION"
+        },
+        {
+          "patent": "US10435414",
+          "examples": [
+            298,
+            299
+          ],
+          "endpoint": "Ki",
+          "stereochemical_evidence": "DISTINCT_CHIRAL_SFC_FRACTIONS_DOCUMENTED_ABSOLUTE_ASSIGNMENT_UNKNOWN",
+          "target_evidence": "PRIMARY_CATALYTIC_REGULATORY_COMPLEX_ARCHIVE_REGULATORY_CHAIN_ONLY"
+        },
+        {
+          "patent": "US12187709",
+          "examples": [
+            48,
+            49
+          ],
+          "endpoint": "Kd",
+          "stereochemical_evidence": "DISTINCT_NAMED_STEREO_CONFIGURATION_DOCUMENTED",
+          "target_evidence": "PRIMARY_ASSAY_HUMAN_CBL_ARCHIVE_HUMAN_CBLC_TARGET_CONTRADICTION"
+        },
+        {
+          "patent": "US12187709",
+          "examples": [
+            202,
+            203
+          ],
+          "endpoint": "Kd",
+          "stereochemical_evidence": "DISTINCT_NAMED_STEREO_CONFIGURATION_DOCUMENTED",
+          "target_evidence": "PRIMARY_ASSAY_HUMAN_CBL_ARCHIVE_HUMAN_CBLC_TARGET_CONTRADICTION"
+        },
+        {
+          "patent": "US12187709",
+          "examples": [
+            280,
+            281
+          ],
+          "endpoint": "Kd",
+          "stereochemical_evidence": "DISTINCT_NAMED_STEREO_CONFIGURATION_DOCUMENTED",
+          "target_evidence": "PRIMARY_ASSAY_HUMAN_CBL_ARCHIVE_HUMAN_CBLC_TARGET_CONTRADICTION"
+        },
+        {
+          "patent": "US12187709",
+          "examples": [
+            200,
+            201
+          ],
+          "endpoint": "Kd",
+          "stereochemical_evidence": "DISTINCT_NAMED_STEREO_CONFIGURATION_DOCUMENTED",
+          "target_evidence": "PRIMARY_ASSAY_HUMAN_CBL_ARCHIVE_HUMAN_CBLC_TARGET_CONTRADICTION"
+        }
+      ],
+      "source_urls": [
+        "https://patents.google.com/patent/US12187709B2",
+        "https://patents.google.com/patent/US10435414B2"
+      ]
+    },
+    "additional_source_checks": [
+      {
+        "endpoint": "Kd",
+        "primary_source": "https://patents.google.com/patent/US9566312B2/en",
+        "locator": "Examples 2.5.13 and 2.17.2; Method 1; Table 2 CypA column",
+        "assessment": "Both complete archive compound aliases and separate reported CypA numerical cells were located. The displayed numbers match the archive. The primary table uses unconventional Kd units in the heading, and independent assignment of the exact differing stereocentres to tested preparations is unresolved.",
+        "experimental_exact_configurations": "UNKNOWN"
+      },
+      {
+        "endpoint": "Ki",
+        "primary_source": "https://patents.google.com/patent/US11312693",
+        "locator": "Example 3, Table 1, Tests 1 and 2; separate cathepsin S and L methods",
+        "assessment": "For the two US11312693 rows, the archive assay title names cathepsin S, but the stored Test 2 value matches the cathepsin L column exactly and the other value is in the cathepsin L Test 1 category and outside the cathepsin S category. The method/title conflict cannot establish a different measured target. Test 1 does not show the exact numerical cell, and preparation and run independence across the archive's patent entries remain open.",
+        "experimental_exact_configurations": "UNKNOWN"
+      },
+      {
+        "endpoint": "Kd",
+        "primary_source": "https://patents.google.com/patent/US20260001886",
+        "locator": "Compounds 3A, 3B and racemate; Example 2 SPR; Table 2 CA1 SPR pKD column",
+        "assessment": "Three archive aliases map to the two separately isolated stereochemical fractions and their racemate, all with a corresponding CA1 cell. Inverting the reported CA1 pKD values to nM reproduces the three archive values. CA1 is the archived target; the patent also gives separate ENPP1 and CA2 columns.",
+        "experimental_exact_configurations": "Separate fractions and racemate supported; relative source naming does not establish independent absolute stereochemistry."
+      },
+      {
+        "endpoint": "Kd",
+        "primary_source": "https://patents.google.com/patent/US20240424113A1/en",
+        "locator": "Section B Biological Assays; Table 3, species-specific Hsp90 SPR columns",
+        "assessment": "The experimental methods and candidate numerical matches were located. The two sequences have a common frozen target key. The archive has no explicit compound alias or target accession for these records, and one value matches cells in both species columns, so the exact example and construct binding is unverified.",
+        "experimental_exact_configurations": "UNKNOWN"
+      },
+      {
+        "endpoint": "Ki",
+        "primary_source": "https://patents.google.com/patent/US11964990",
+        "locator": "Example 3, Table 7 Bcl-2 TR-FRET Ki; patent family ID 85382827",
+        "assessment": "The three archive records use the same Example 3 number and rounded Ki in a single patent family. The primary Table 7 value rounds to the archive value after conversion. Evidence supports one reported example across family documents. Exact run identity and chemical preparation independence remain unresolved.",
+        "experimental_exact_configurations": "UNKNOWN"
+      }
+    ]
+  },
+  "sensitivity_support": {
+    "GATE": {
+      "R02_retained": {
+        "Kd": 798,
+        "Ki": 4822
+      },
+      "sensitivity": {
+        "Kd": 789,
+        "Ki": 4819
+      }
+    },
+    "path_original": {
+      "Kd": {
+        "baseline_sources": 16,
+        "sensitivity_sources": 14,
+        "baseline_links_or_slots": 32,
+        "sensitivity_links_or_slots": 28
+      },
+      "Ki": {
+        "baseline_sources": 15,
+        "sensitivity_sources": 14,
+        "baseline_links_or_slots": 29,
+        "sensitivity_links_or_slots": 27
+      }
+    },
+    "path_recheck": {
+      "Kd": {
+        "baseline_sources": 64,
+        "sensitivity_sources": 60,
+        "baseline_links_or_slots": 128,
+        "sensitivity_links_or_slots": 119
+      },
+      "Ki": {
+        "baseline_sources": 60,
+        "sensitivity_sources": 58,
+        "baseline_links_or_slots": 119,
+        "sensitivity_links_or_slots": 115
+      }
+    },
+    "ranking_original": {
+      "Kd": {
+        "baseline_sources": 16,
+        "sensitivity_sources": 13,
+        "baseline_links_or_slots": 512,
+        "sensitivity_links_or_slots": 416
+      },
+      "Ki": {
+        "baseline_sources": 14,
+        "sensitivity_sources": 14,
+        "baseline_links_or_slots": 448,
+        "sensitivity_links_or_slots": 448
+      }
+    },
+    "ranking_new": {
+      "Kd": {
+        "baseline_sources": 16,
+        "sensitivity_sources": 12,
+        "baseline_links_or_slots": 512,
+        "sensitivity_links_or_slots": 384
+      },
+      "Ki": {
+        "baseline_sources": 16,
+        "sensitivity_sources": 15,
+        "baseline_links_or_slots": 512,
+        "sensitivity_links_or_slots": 480
+      }
+    },
+    "full_O_SRC": {
+      "Kd": {
+        "baseline_sources": 206,
+        "sensitivity_sources": 196,
+        "baseline_links_or_slots": 8150,
+        "sensitivity_links_or_slots": 7369
+      },
+      "Ki": {
+        "baseline_sources": 1948,
+        "sensitivity_sources": 1945,
+        "baseline_links_or_slots": 264231,
+        "sensitivity_links_or_slots": 263930
+      }
+    }
+  },
+  "sensitivity_results": {
+    "display_rounding": "Values in pAffinity are displayed to eight decimal places in this member. Calculations used frozen precision.",
+    "GATE": {
+      "five_fit_risks_and_contrasts": [
+        {
+          "arm": "S",
+          "endpoint_layer": "Kd",
+          "R02_retained": {
+            "MAE_h0": 0.50437295,
+            "MAE_h1": 0.51039962,
+            "MAE_h_aff": 0.50332298,
+            "MAE_h_1d": 0.50287533,
+            "A": -0.00602668,
+            "J_aff": -0.00707665,
+            "J_1d": -0.00752429
+          },
+          "exclude_12": {
+            "MAE_h0": 0.50602853,
+            "MAE_h1": 0.51189214,
+            "MAE_h_aff": 0.50487307,
+            "MAE_h_1d": 0.50443573,
+            "A": -0.00586362,
+            "J_aff": -0.00701908,
+            "J_1d": -0.00745641
+          }
+        },
+        {
+          "arm": "S",
+          "endpoint_layer": "Ki",
+          "R02_retained": {
+            "MAE_h0": 0.54483715,
+            "MAE_h1": 0.53542024,
+            "MAE_h_aff": 0.54553853,
+            "MAE_h_1d": 0.54553781,
+            "A": 0.00941691,
+            "J_aff": 0.01011829,
+            "J_1d": 0.01011757
+          },
+          "exclude_12": {
+            "MAE_h0": 0.54471749,
+            "MAE_h1": 0.53529589,
+            "MAE_h_aff": 0.54543777,
+            "MAE_h_1d": 0.54544423,
+            "A": 0.0094216,
+            "J_aff": 0.01014189,
+            "J_1d": 0.01014834
+          }
+        },
+        {
+          "arm": "S",
+          "endpoint_layer": "KD_KI_EQUAL",
+          "R02_retained": {
+            "MAE_h0": 0.52460505,
+            "MAE_h1": 0.52290993,
+            "MAE_h_aff": 0.52443076,
+            "MAE_h_1d": 0.52420657,
+            "A": 0.00169511,
+            "J_aff": 0.00152082,
+            "J_1d": 0.00129664
+          },
+          "exclude_12": {
+            "MAE_h0": 0.52537301,
+            "MAE_h1": 0.52359402,
+            "MAE_h_aff": 0.52515542,
+            "MAE_h_1d": 0.52493998,
+            "A": 0.00177899,
+            "J_aff": 0.0015614,
+            "J_1d": 0.00134596
+          }
+        },
+        {
+          "arm": "G",
+          "endpoint_layer": "Kd",
+          "R02_retained": {
+            "MAE_h0": 0.53979441,
+            "MAE_h1": 0.51190317,
+            "MAE_h_aff": 0.5369538,
+            "MAE_h_1d": 0.53624132,
+            "A": 0.02789123,
+            "J_aff": 0.02505062,
+            "J_1d": 0.02433815
+          },
+          "exclude_12": {
+            "MAE_h0": 0.53985403,
+            "MAE_h1": 0.51174492,
+            "MAE_h_aff": 0.53709128,
+            "MAE_h_1d": 0.53640546,
+            "A": 0.02810911,
+            "J_aff": 0.02534636,
+            "J_1d": 0.02466054
+          }
+        },
+        {
+          "arm": "G",
+          "endpoint_layer": "Ki",
+          "R02_retained": {
+            "MAE_h0": 0.60105932,
+            "MAE_h1": 0.55690685,
+            "MAE_h_aff": 0.59792508,
+            "MAE_h_1d": 0.59718563,
+            "A": 0.04415247,
+            "J_aff": 0.04101823,
+            "J_1d": 0.04027878
+          },
+          "exclude_12": {
+            "MAE_h0": 0.60083418,
+            "MAE_h1": 0.55683455,
+            "MAE_h_aff": 0.59771796,
+            "MAE_h_1d": 0.59698002,
+            "A": 0.04399964,
+            "J_aff": 0.04088341,
+            "J_1d": 0.04014547
+          }
+        },
+        {
+          "arm": "G",
+          "endpoint_layer": "KD_KI_EQUAL",
+          "R02_retained": {
+            "MAE_h0": 0.57042686,
+            "MAE_h1": 0.53440501,
+            "MAE_h_aff": 0.56743944,
+            "MAE_h_1d": 0.56671348,
+            "A": 0.03602185,
+            "J_aff": 0.03303443,
+            "J_1d": 0.03230846
+          },
+          "exclude_12": {
+            "MAE_h0": 0.57034411,
+            "MAE_h1": 0.53428973,
+            "MAE_h_aff": 0.56740462,
+            "MAE_h_1d": 0.56669274,
+            "A": 0.03605437,
+            "J_aff": 0.03311489,
+            "J_1d": 0.03240301
+          }
+        }
+      ],
+      "baseline_checks": {
+        "by_fit": {
+          "original": {
+            "checks": 210,
+            "binary64_exact_matches": 210,
+            "maximum_abs_diff": 0.0
+          },
+          "retained": {
+            "checks": 210,
+            "binary64_exact_matches": 210,
+            "maximum_abs_diff": 0.0
+          }
+        },
+        "mean5": {
+          "original": {
+            "checks": 42,
+            "binary64_exact_matches": 42,
+            "maximum_abs_diff": 0.0
+          },
+          "retained": {
+            "checks": 42,
+            "binary64_exact_matches": 42,
+            "maximum_abs_diff": 0.0
+          }
+        }
+      },
+      "direction_checks": {
+        "by_fit": {
+          "signed_comparisons": 90,
+          "changes": []
+        },
+        "mean5": {
+          "signed_comparisons": 18,
+          "changes": []
+        },
+        "mean5_G_minus_S": {
+          "signed_comparisons": 9,
+          "changes": []
+        }
+      }
+    },
+    "anchored_deletion": {
+      "equal_endpoint_five_fit_contrasts": [
+        {
+          "state": "retained_support_rebuilt_reference",
+          "arm": "G",
+          "reference": "FIT_ROW_UNIFORM",
+          "J30_aff": 0.04731759,
+          "J30_1d": 0.0463186,
+          "C_I": 0.02347914,
+          "J30_minusI_aff": 0.02383845,
+          "J30_minusI_1d": 0.02283945
+        },
+        {
+          "state": "retained_support_rebuilt_reference",
+          "arm": "G",
+          "reference": "FIT_PROTEIN_INPUT_UNIFORM",
+          "J30_aff": 0.04731759,
+          "J30_1d": 0.0463186,
+          "C_I": 0.02247529,
+          "J30_minusI_aff": 0.0248423,
+          "J30_minusI_1d": 0.02384331
+        },
+        {
+          "state": "retained_support_rebuilt_reference",
+          "arm": "S",
+          "reference": "FIT_ROW_UNIFORM",
+          "J30_aff": 0.00558165,
+          "J30_1d": 0.00431182,
+          "C_I": 0.00173808,
+          "J30_minusI_aff": 0.00384357,
+          "J30_minusI_1d": 0.00257374
+        },
+        {
+          "state": "retained_support_rebuilt_reference",
+          "arm": "S",
+          "reference": "FIT_PROTEIN_INPUT_UNIFORM",
+          "J30_aff": 0.00558165,
+          "J30_1d": 0.00431182,
+          "C_I": 0.00116608,
+          "J30_minusI_aff": 0.00441557,
+          "J30_minusI_1d": 0.00314573
+        },
+        {
+          "state": "retained_support_minus_r03_12",
+          "arm": "G",
+          "reference": "FIT_ROW_UNIFORM",
+          "J30_aff": 0.04826553,
+          "J30_1d": 0.04733049,
+          "C_I": 0.02401069,
+          "J30_minusI_aff": 0.02425484,
+          "J30_minusI_1d": 0.0233198
+        },
+        {
+          "state": "retained_support_minus_r03_12",
+          "arm": "G",
+          "reference": "FIT_PROTEIN_INPUT_UNIFORM",
+          "J30_aff": 0.04826553,
+          "J30_1d": 0.04733049,
+          "C_I": 0.02236692,
+          "J30_minusI_aff": 0.02589861,
+          "J30_minusI_1d": 0.02496357
+        },
+        {
+          "state": "retained_support_minus_r03_12",
+          "arm": "S",
+          "reference": "FIT_ROW_UNIFORM",
+          "J30_aff": 0.00601984,
+          "J30_1d": 0.00476961,
+          "C_I": 0.00245163,
+          "J30_minusI_aff": 0.00356821,
+          "J30_minusI_1d": 0.00231798
+        },
+        {
+          "state": "retained_support_minus_r03_12",
+          "arm": "S",
+          "reference": "FIT_PROTEIN_INPUT_UNIFORM",
+          "J30_aff": 0.00601984,
+          "J30_1d": 0.00476961,
+          "C_I": 0.00180011,
+          "J30_minusI_aff": 0.00421974,
+          "J30_minusI_1d": 0.0029695
+        }
+      ],
+      "direction_changes_by_contrast_all_layers": {
+        "J30_aff": 2,
+        "J30_1d": 2,
+        "C_I": 4,
+        "J30_minusI_aff": 0,
+        "J30_minusI_1d": 0
+      },
+      "direction_changes_by_contrast_pooled": {
+        "J30_aff": 0,
+        "J30_1d": 0,
+        "C_I": 0,
+        "J30_minusI_aff": 0,
+        "J30_minusI_1d": 0
+      }
+    },
+    "paths": {
+      "scope": "GINE, D, full span, h1 and q, restricted row uniform with per-source renormalization",
+      "baseline_fields_checked": 120,
+      "equal_endpoint_five_fit_skill": {
+        "path_original": {
+          "R02_retained": {
+            "h1": 0.28619844,
+            "q": -0.23994916
+          },
+          "exclude_12": {
+            "h1": 0.21736023,
+            "q": -0.25834397
+          }
+        },
+        "path_recheck": {
+          "R02_retained": {
+            "h1": 0.14650549,
+            "q": -0.20200742
+          },
+          "exclude_12": {
+            "h1": 0.14974526,
+            "q": -0.20529111
+          }
+        }
+      }
+    },
+    "complete_response": {
+      "scope": "GINE q, D/P/DP full spans, both complete-support reference policies",
+      "baseline_fields_checked": 300,
+      "equal_endpoint_five_fit_skill_and_permutation": {
+        "R02_retained": {
+          "D": {
+            "FIT_ROW_UNIFORM": {
+              "Skill": -0.22756935,
+              "Skill_perm": -0.46064111
+            },
+            "FIT_PROTEIN_INPUT_UNIFORM": {
+              "Skill": -0.22156997,
+              "Skill_perm": -0.45430682
+            }
+          },
+          "P": {
+            "FIT_ROW_UNIFORM": {
+              "Skill": -0.29206356,
+              "Skill_perm": -0.52788269
+            },
+            "FIT_PROTEIN_INPUT_UNIFORM": {
+              "Skill": -0.29872499,
+              "Skill_perm": -0.53272169
+            }
+          },
+          "DP": {
+            "FIT_ROW_UNIFORM": {
+              "Skill": -0.57207694,
+              "Skill_perm": -0.7893134
+            },
+            "FIT_PROTEIN_INPUT_UNIFORM": {
+              "Skill": -0.57287959,
+              "Skill_perm": -0.78893718
+            }
+          }
+        },
+        "exclude_12": {
+          "D": {
+            "FIT_ROW_UNIFORM": {
+              "Skill": -0.23150094,
+              "Skill_perm": -0.45981875
+            },
+            "FIT_PROTEIN_INPUT_UNIFORM": {
+              "Skill": -0.22540879,
+              "Skill_perm": -0.45345438
+            }
+          },
+          "P": {
+            "FIT_ROW_UNIFORM": {
+              "Skill": -0.29340877,
+              "Skill_perm": -0.52541293
+            },
+            "FIT_PROTEIN_INPUT_UNIFORM": {
+              "Skill": -0.29892966,
+              "Skill_perm": -0.5296924
+            }
+          },
+          "DP": {
+            "FIT_ROW_UNIFORM": {
+              "Skill": -0.57560968,
+              "Skill_perm": -0.78858174
+            },
+            "FIT_PROTEIN_INPUT_UNIFORM": {
+              "Skill": -0.57525633,
+              "Skill_perm": -0.7877003
+            }
+          }
+        }
+      }
+    },
+    "fixed_query": {
+      "ranking_original": {
+        "baseline_fields_checked": 216,
+        "distance_minus_gradient_selection_loss": {
+          "R02_retained": {
+            "4": {
+              "Kd": 0.06533364,
+              "Ki": 0.02049759
+            },
+            "8": {
+              "Kd": 0.02969901,
+              "Ki": -0.01969389
+            }
+          },
+          "exclude_12": {
+            "4": {
+              "Kd": 0.04209774,
+              "Ki": 0.02049759
+            },
+            "8": {
+              "Kd": 0.02885521,
+              "Ki": -0.01969389
+            }
+          }
+        }
+      },
+      "ranking_new": {
+        "baseline_fields_checked": 216,
+        "distance_minus_gradient_selection_loss": {
+          "R02_retained": {
+            "4": {
+              "Kd": -0.03092054,
+              "Ki": -0.0019909
+            },
+            "8": {
+              "Kd": -0.00650444,
+              "Ki": -0.04854557
+            }
+          },
+          "exclude_12": {
+            "4": {
+              "Kd": -0.0363285,
+              "Ki": -0.02903699
+            },
+            "8": {
+              "Kd": -0.02159055,
+              "Ki": -0.04276074
+            }
+          }
+        }
+      }
+    }
+  },
+  "scope": "All 54 prespecified groups; 12 retained GATE groups withdrawn in a distinct sensitivity scenario. Frozen labels, models, FIT calibrators, and original evaluation supports retain their archived definitions.",
+  "remaining_source_scope": "Exact configurations, assay constructs, patent-family run independence and other groups beyond the prespecified 54 remain subject to source availability. This is a targeted development sensitivity, not a prevalence estimate or independent experimental validation."
+}

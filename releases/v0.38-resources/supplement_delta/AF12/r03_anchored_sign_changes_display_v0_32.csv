@@ -1,0 +1,9 @@
+pipeline,fit,endpoint_layer,reference,contrast,r02_retained,exclude_12,delta
+GINE,71,Kd,Protein-input-uniform,C_I,+0.00254534,-0.00020425,-0.00274959
+SMILES,71,Kd,Row-uniform,J30_aff,-0.00305571,+0.00370391,+0.00675962
+SMILES,71,Kd,Row-uniform,J30_1d,-0.00584123,+0.00047290,+0.00631413
+SMILES,71,Kd,Row-uniform,C_I,-0.00730657,+0.00044139,+0.00774796
+SMILES,71,Kd,Protein-input-uniform,J30_aff,-0.00305571,+0.00370391,+0.00675962
+SMILES,71,Kd,Protein-input-uniform,J30_1d,-0.00584123,+0.00047290,+0.00631413
+SMILES,71,Kd,Protein-input-uniform,C_I,-0.00467287,+0.00305175,+0.00772462
+SMILES,71,Kd/Ki equal,Row-uniform,C_I,-0.00001508,+0.00385011,+0.00386520

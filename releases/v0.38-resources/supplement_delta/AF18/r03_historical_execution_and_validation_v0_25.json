@@ -1,0 +1,91 @@
+{
+  "schema": "DTI_R03_HISTORICAL_EXECUTION_AND_SCOPED_VALIDATION_v0_25",
+  "manuscript_version": "0.25",
+  "summary_scope": "WP1 v1.4 successful execution provenance and targeted BindingDB development reconstructions",
+  "historical_execution": {
+    "status": "PRODUCER_BOUND_BY_CONTEMPORANEOUS_EDIT_AND_EXECUTION_RECORDS",
+    "successful_branch": 3,
+    "exit_code": 0,
+    "gate": "GO_LABEL_FREEZE",
+    "started_local": "2026-08-10T16:42:27.769+08:00",
+    "completed_local": "2026-08-10T16:44:27.599+08:00",
+    "source_path": "scripts/wp1_v1_4_freeze_labels_and_tasks.py",
+    "source_bytes": 26948,
+    "source_sha256": "a399fc275f7db48351fae1c9b74dba8f07a5a0e051e30a578a97b95a44c13d77",
+    "source_reassembly": "The recorded source creation and four patches reproduced the registered file byte for byte.",
+    "formal_input_identities_bound": 7,
+    "outputs": "The formal run assertions and the checksums of the frozen outputs passed.",
+    "original_per_candidate_selection_log_status": "NOT_RECOVERED"
+  },
+  "historical_bindingdb_development_stdout": {
+    "formal_input_records": 101504,
+    "evidence_units": 101388,
+    "raw_records_collapsed": 116,
+    "evidence_units_with_multiple_records": 109
+  },
+  "registered_target_reconstruction": {
+    "groups": 900,
+    "formal_input_records": 991,
+    "evidence_units": 991,
+    "exact_archived_nm_conversions": 991,
+    "groups_with_saved_smiles_count_above_one": 54,
+    "reconstructed_maximum_frequency_ties": 51,
+    "same_eu_multi_record_collapses": 0,
+    "frozen_model_input_matches": 900,
+    "candidate_selection_details": "Reconstructed from the bound rules and frozen input and output artifacts. The frequencies and ties are reconstruction values."
+  },
+  "separate_duplicate_eu_reconstruction": {
+    "scope": "Two retained BindingDB development MODEL_GATE groups, separate from the 900-group reconstruction. The Ki group also served as a direct source in retained complete O_SRC.",
+    "groups_by_endpoint": {
+      "Kd": 1,
+      "Ki": 1
+    },
+    "formal_input_records": 4,
+    "multi_record_evidence_units": 2,
+    "collapsed_records": 2,
+    "frozen_model_input_matches": 2,
+    "checked_fields": [
+      "evidence-unit identity and membership",
+      "retained source record",
+      "rounded pAffinity",
+      "frozen group label",
+      "frozen molecular and sequence hashes"
+    ],
+    "starting_material": "Frozen formal inputs",
+    "archival_measurement_conversion_repeated": false,
+    "model_calls": 0
+  },
+  "historical_lineage_scope_note": "frozen_lineage_scope.json is the v0.23 reconstruction receipt carried forward with its original bytes and its historical knowledge state. This v0.25 entry adds recovered execution provenance and evidence from the two separately verified real duplicate groups.",
+  "local_source_receipts": [
+    {
+      "path": "DTI_R03_closeout_v0_1/history/producer_binding_receipt.json",
+      "bytes": 12371,
+      "sha256": "16eae729995ee5d2a295c0d6e1b90ac321fb03e7c43f8c496d92ba7ea535ceac"
+    },
+    {
+      "path": "DTI_R03_closeout_v0_1/selection/existing_selection_ledger_receipt.json",
+      "bytes": 958,
+      "sha256": "5222733b0c70a80c36e916ac6a47d60fa4b6d0bf5d4e9c69537e5a576bd795f1"
+    },
+    {
+      "path": "DTI_R03_closeout_v0_1/selection/historical_source_bound_selection_receipt.json",
+      "bytes": 2041,
+      "sha256": "d1f62b100d33896564a53d72ce4bd08b49ba0d9e86f451d91aa03a618620e1c9"
+    },
+    {
+      "path": "DTI_R03_closeout_v0_1/scope/duplicate_eu_scope.json",
+      "bytes": 7504,
+      "sha256": "9ca2931155c7960b6af267c89ca048a03520ba7fa072ab3a6f1eea9385e75292"
+    },
+    {
+      "path": "DTI_R03_closeout_v0_1/duplicate_eu_verified/duplicate_eu_verification.json",
+      "bytes": 2905,
+      "sha256": "af6f96cd03428b0e1ab3bf81b6bddcf6b4aa9dc5c689c8d0fc44f2db7ad36e76"
+    },
+    {
+      "path": "DTI_R03_closeout_v0_1/scope/independent_locked_case_qa.json",
+      "bytes": 1127,
+      "sha256": "a9ada6d6f647037065fe8e873c81f81e1d0456dfdbc0a1a8796fc3f0d975e6be"
+    }
+  ]
+}
